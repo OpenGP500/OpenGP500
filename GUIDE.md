@@ -1,0 +1,81 @@
+# How OpenGP500 works
+
+With the default season, "1998 (ORIGINAL)", this is the original game: same rules,
+circuits, bikes, riders, AI, championship and saved games, all read from your copy.
+Everything else is new, and you can use it or not.
+
+## New in the menus
+
+- **Main menu**: two new rows, CUSTOM CHAMPIONSHIP and CONTENT.
+- **Options > Graphics**: Classic or Modern look, widescreen resolutions, an "Extreme"
+  level with a longer draw distance, VSync and the menu language.
+- **Options > Difficulty**: opposition strength up to 180 %, show or hide the ghost, and the
+  season (see Mods).
+- **Options > Controls**: force feedback strength, invert steering (for handlebar
+  setups) and the adaptive triggers of a DualSense. Any gamepad works in the menus.
+
+## Custom championship
+
+Make your own calendar: 1 to 64 rounds, in any order, with the stock circuits and the
+mod circuits that have AI data. Save it with a name and use it again whenever you want.
+
+It shares the saved games with the normal championship, so there is only one
+championship in progress at a time.
+
+## World records and the weekly challenge
+
+In time trial, the circuit selection has a WORLD RECORDS button. There you see the full
+list of each stock circuit and the table of the weekly challenge.
+
+- Only laps with the stock 1998 season and bikes, without assists and with the normal
+  game rules, count for the world records.
+- The weekly challenge sets the circuit, the bike and the weather. The WEEKLY CHALLENGE
+  button gets it. One row per player, your best lap.
+- GET GHOST loads someone's lap as your ghost.
+
+Your laps are only sent if you accept "Share my laps". What goes to the server: an
+anonymous alias, the lap with its ghost and a fingerprint to check it, and the game
+version. No name, no email and no files of your game. STOP SHARING stops it, and DELETE
+MY DATA removes your alias, laps and ghosts from the server.
+
+The tables are public, with a daily public copy. The server keeps your IP only truncated
+and hashed, for 30 days.
+
+To switch the online part off, write `url=off` in
+`%USERPROFILE%\AppData\LocalLow\OpenGP500\OpenGP500\Online\online.txt`.
+
+## Mods
+
+Drop the mod in the `Mods` folder as you downloaded it (zip, rar, 7z, ace or a folder)
+and start the game. The CONTENT screen shows what came in, and why if something didn't.
+You never have to edit a mod's files.
+
+- **Circuits** show up in the circuit list. If their AI data is good you can race
+  against the AI. If not, time trial and practice. Their records are kept apart.
+- **Seasons** (riders, teams, bikes, menus, sounds) are chosen in Options > Difficulty >
+  SEASON. "1998 (ORIGINAL)" is always there.
+- **Audio packs** and **complete community installs** work too. An install is split into
+  its circuits, its season and its sounds.
+- **Mod bikes** can be ridden in single race and time trial, on the OPEN BIKES pages
+  after the normal teams. Not in the championship, and no records with them.
+
+Mods are made by other people and don't come with OpenGP500. Check their licence before
+sharing them.
+
+## LAN
+
+With the stock content, LAN works like the original. With mods, the host can also tick
+mod circuits (up to 50), pick a custom calendar, and anyone can change bike in the room.
+If a player doesn't have something, the game asks them once and downloads it from the
+room. Everybody needs the same season.
+
+Every PC needs the same OpenGP500 version and its own copy of the game. Allow
+`OpenGP500.exe` in the Windows firewall (private networks).
+
+Nothing from the original game goes over the network: each PC uses its own copy.
+
+I've tested it with two PCs. If you play with more, tell me how it goes.
+
+## HD mode
+
+Not in this version.
