@@ -33,16 +33,28 @@ list of each stock circuit and the table of the weekly challenge.
   button gets it. One row per player, your best lap.
 - GET GHOST loads someone's lap as your ghost.
 
-Your laps are only sent if you accept "Share my laps". What goes to the server: an
-anonymous alias, the lap with its ghost and a fingerprint to check it, and the game
-version. No name, no email and no files of your game. STOP SHARING stops it, and DELETE
-MY DATA removes your alias, laps and ghosts from the server.
+The first time you reach the main menu the game asks once whether to share your laps
+(ACCEPT is selected; NO, THANKS sends nothing). Your laps are only sent if you accept
+"Share my laps"; until you answer, or if you say no, they are kept only on your PC (never sent), and if you accept later the
+best lap of each circuit is sent then. You can change your answer in WORLD RECORDS. What goes to the server: your
+rider name (as your public alias), the lap with its ghost and a fingerprint to
+check it, and the game version. No email and no files of your game. STOP SHARING stops it (the laps
+stay on your PC, unsent), and DELETE MY DATA (also offered if you said no) removes your alias, laps and ghosts from the
+server and the unsent laps from your PC.
 
 The tables are public, with a daily public copy. The server keeps your IP only truncated
 and hashed, for 30 days.
 
+The alias shown in the tables is your rider name, the one you type when you choose a
+team (letters, digits, space and `_ - .`, 3 to 20 characters; accents are written without
+them). If someone already has it, a short code is added to it. If you change your name, the
+alias follows it the next time the menus run. Until you have chosen a name, a generated alias
+is used. If you accepted an earlier version of the question (which said the alias was anonymous),
+the game asks once more, and keeps your alias as it was until you answer.
+
 To switch the online part off, write `url=off` in
 `%USERPROFILE%\AppData\LocalLow\OpenGP500\OpenGP500\Online\online.txt`.
+To use another alias instead of your rider name, write `alias=...` in that same file.
 
 ## Mods
 

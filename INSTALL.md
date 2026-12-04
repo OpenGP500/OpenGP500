@@ -50,4 +50,4 @@ Delete the OpenGP500 folder. Your game isn't touched.
 
 Your settings, ghosts and calendars are in `%USERPROFILE%\AppData\LocalLow\OpenGP500\`.
 Delete that folder too if you want everything gone. If you shared laps online, use
-DELETE MY DATA in the WORLD RECORDS screen first.
+DELETE MY DATA in the WORLD RECORDS screen first (it also removes the laps kept unsent on your PC).

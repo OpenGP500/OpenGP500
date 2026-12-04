@@ -31,8 +31,8 @@ problems in [INSTALL.md](INSTALL.md).
 Menus, options, online records, the weekly challenge, LAN and mods are explained in
 [GUIDE.md](GUIDE.md).
 
-The online part is optional. You can look at the tables whenever you want, but your laps
-aren't sent until you agree to share them.
+The online part is optional. You can look at the tables whenever you want. The game asks
+once, at the main menu, whether to share your laps; they aren't sent unless you accept.
 
 ## Bugs and help
 
