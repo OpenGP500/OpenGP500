@@ -43,6 +43,8 @@ OpenGP500 never changes your copy of the game.
   a new installation, racing. Menus, options and circuits still work. I want to support
   more editions of the game in the next versions.
 - A CD image alone isn't enough (see above).
+- If you see "Failed to initialize IL2CPP", the extraction is incomplete: extract the whole
+  zip again into an empty folder.
 
 ## Uninstall
 
