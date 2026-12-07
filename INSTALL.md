@@ -3,8 +3,8 @@
 ## Before you start
 
 - Windows, 64-bit.
-- The original game installed on your PC. If yours is a minimal install, the CD (or an
-  image of it) fills in the rest.
+- The original game installed on your PC, or the original CD (or an image of it): OpenGP500
+  can install from the CD by itself, without the old installer.
 - Unzip OpenGP500 in a folder you can write to, not in Program Files. It creates a few
   folders next to the program (`Imported`, `Seasons`, `CD`...). Leave them alone.
 
@@ -25,14 +25,40 @@ The game starts in English. You can change the language in Options > Graphics
 If something looks wrong after you change or move your game, press Re-import in the
 main menu > Content.
 
-## Only have the CD?
+Season mods go in the `Mods` folder as the archive OR as the folder, not both.
 
-Make an image of it (`.iso`, or `.cue` + `.bin`), put it in the `CD` folder next to
-OpenGP500 and start again. OpenGP500 copies what it needs from the image once, into its
-own folder.
+## No installer? Install from the CD or an image
 
-You still need at least a minimal installation of the game. An image alone isn't
-enough.
+The original installer from 1999 doesn't start on current Windows. You don't need it:
+OpenGP500 can install the game by itself from the CD or from an image of it.
+
+1. Start OpenGP500. If it doesn't find a copy of the game, you get the "game copy is
+   missing" screen.
+2. Press "Install from the CD / image...".
+3. Put the CD in the drive. If OpenGP500 finds exactly one disc or image, it reads it by
+   itself; if it finds several, choose one; if none, type the path. If you have an image instead,
+   type the path of the file (`.iso`, `.bin`, `.img` or `.cue`) in the box, or put the image in the
+   `CD` folder next to OpenGP500 and it is offered for you. You can also type the folder with the
+   contents of the CD.
+4. It shows how much space it needs (about 420 MB) and where it will put the game:
+   `%USERPROFILE%\AppData\LocalLow\OpenGP500\Game` (or `Game-2`, `Game-3`... if that
+   name is already taken). Press "Install". You see the progress and
+   you can cancel; nothing is left behind if you do. If the disc is damaged and stops
+   answering, OpenGP500 gives up after a few seconds and the half-done temporary folder is
+   removed the next time OpenGP500 starts.
+5. When it ends, press "Continue" (or Esc). If you close the game before that, next time it
+   offers "Use the existing installation" instead of copying again.
+   The game starts as with any installed copy.
+
+If some of the intro films can't be read (a scratched disc), the game says so and works
+without them. OpenGP500 never runs anything from the disc, never writes to it and doesn't touch
+the Windows registry. To remove the installed game, delete that `Game` folder.
+
+## Only have an image and an installed copy that lacks files?
+
+If your installation of the original game is a minimal one, put an image of the CD in the `CD`
+folder next to OpenGP500 and start again. OpenGP500 copies what it needs from the image once,
+into its own folder.
 
 OpenGP500 never changes your copy of the game.
 
@@ -42,7 +68,6 @@ OpenGP500 never changes your copy of the game.
   them, the game tells you what won't work: saved games, Continue, the ghost lap and, on
   a new installation, racing. Menus, options and circuits still work. I want to support
   more editions of the game in the next versions.
-- A CD image alone isn't enough (see above).
 - If you see "Failed to initialize IL2CPP", the extraction is incomplete: extract the whole
   zip again into an empty folder.
 

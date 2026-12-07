@@ -7,12 +7,14 @@ things: online lap records, a weekly hotlap challenge, mods and LAN races with m
 It's free and it's a fan project. It doesn't include any file from the original game,
 so you need your own copy.
 
-This is version 0.1.0, the first public one. Expect some rough edges.
+This is version 0.1.1. Expect some rough edges.
 
 ## What you need
 
 - Windows, 64-bit.
-- The original game installed on your PC. OpenGP500 finds it by itself.
+- The original game installed on your PC (OpenGP500 finds it by itself), or the original CD or
+  an image of it: OpenGP500 can install from there without the old setup, which doesn't run
+  on current Windows.
 - Keyboard, gamepad or wheel.
 
 ## Install
@@ -23,8 +25,9 @@ This is version 0.1.0, the first public one. Expect some rough edges.
 3. Run `OpenGP500.exe`. The first time, it looks for your copy and prepares the data.
    Under a minute, and only the first time. After that it starts straight away.
 
-If it can't find your copy, it asks you for the folder. More details and common
-problems in [INSTALL.md](INSTALL.md).
+If it can't find your copy, it asks you for the folder, or you can press "Install from the
+CD / image..." to play without installing the original. More details and common problems in
+[INSTALL.md](INSTALL.md).
 
 ## How it works
 

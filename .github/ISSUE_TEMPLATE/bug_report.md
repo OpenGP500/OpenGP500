@@ -9,7 +9,7 @@ labels: bug
 pictures, films or saved games). Issues with them will be closed.
 
 ## Version
-Main menu > About, for example `0.1.0`:
+Main menu > About, for example `0.1.1`:
 
 ## Season and mods
 - Season (Options > Difficulty > SEASON), for example "1998 (ORIGINAL)":
