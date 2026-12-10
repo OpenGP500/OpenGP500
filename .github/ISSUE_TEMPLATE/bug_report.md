@@ -12,7 +12,7 @@ pictures, films or saved games). Issues with them will be closed.
 Main menu > About, for example `0.1.1`:
 
 ## Season and mods
-- Season (Options > Difficulty > SEASON), for example "1998 (ORIGINAL)":
+- Season (main menu > CONTENT > SEASON; in 0.1.1 Options > Difficulty > SEASON), for example "1998 (ORIGINAL)":
 - Mods in your `Mods` folder, or "none":
 
 ## What happened

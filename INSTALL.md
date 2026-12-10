@@ -25,7 +25,19 @@ The game starts in English. You can change the language in Options > Graphics
 If something looks wrong after you change or move your game, press Re-import in the
 main menu > Content.
 
-Season mods go in the `Mods` folder as the archive OR as the folder, not both.
+## Mods
+
+1. Put the mod in the `Mods` folder next to `OpenGP500.exe`, as you downloaded it (zip, rar,
+   7z, ace or a folder). For a season mod, the archive OR the folder, not both. From 0.1.2
+   you can also use ADD MOD in main menu > CONTENT.
+2. Start the game (or press Re-import in main menu > CONTENT). The CONTENT screen lists what
+   came in, and why if something didn't.
+3. Circuits show up in the circuit list by themselves. **A season mod has one more step**:
+   choose it in the SEASON row, or the game keeps using the season selected before.
+   - 0.1.2 and later: main menu > CONTENT > SEASON (applied when you leave CONTENT).
+   - 0.1.1: Options > Difficulty > SEASON.
+
+More in [GUIDE.md](GUIDE.md), section Mods.
 
 ## No installer? Install from the CD or an image
 

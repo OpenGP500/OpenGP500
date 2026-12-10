@@ -6,11 +6,12 @@ Everything else is new, and you can use it or not.
 
 ## New in the menus
 
-- **Main menu**: new rows CUSTOM CHAMPIONSHIP, CONTENT and WORLD RECORDS.
+- **Main menu**: new rows CUSTOM CHAMPIONSHIP, CONTENT and WORLD RECORDS. CONTENT shows your
+  mods and, from 0.1.2, is where you choose the SEASON, ROSTER and SEASON LOOK (see Mods).
 - **Options > Graphics**: Classic or Modern look, widescreen resolutions, a "Minimum"
   level for slow PCs, an "Extreme" level with a longer draw distance, VSync and the menu language.
-- **Options > Difficulty**: opposition strength up to 180 %, show or hide the ghost, and the
-  season (see Mods).
+- **Options > Difficulty**: opposition strength up to 180 % and show or hide the ghost (in
+  0.1.1 also the season rows).
 - **Options > Controls**: force feedback strength, invert steering (for handlebar
   setups) and the adaptive triggers of a DualSense. Any gamepad works in the menus.
 
@@ -65,13 +66,22 @@ Drop the mod in the `Mods` folder as you downloaded it (zip, rar, 7z, ace or a f
 and start the game. The CONTENT screen shows what came in, and why if something didn't.
 You never have to edit a mod's files.
 
+From 0.1.2 you can also use the ADD MOD button in CONTENT: choose the files (or a folder) and the game copies
+them to `Mods` and imports them. If a file with that name is already there, the new one is copied
+as `name (2)` and the old one is not touched.
+
 Put a season mod in `Mods` as the archive OR as the folder, not both. If both are there, the
 game uses one season and tells you.
 
 - **Circuits** show up in the circuit list. If their AI data is good you can race
   against the AI. If not, time trial and practice. Their records are kept apart.
-- **Seasons** (riders, teams, bikes, menus, sounds) are chosen in Options > Difficulty >
-  SEASON. "1998 (ORIGINAL)" is always there.
+  From 0.1.2, their textures are also written as PNG files in `Imported\tracks\<circuit>\model\textures`:
+  put a .bmp, .tga or edited .png with the same name there to replace one (Classic). Re-import never overwrites it.
+- **Seasons** (riders, teams, bikes, menus, sounds) have one more step: choose the season in
+  the SEASON row, or the game keeps using the one selected before. A season you added shows
+  up in the CONTENT list straight away, but it isn't used until you choose it. The SEASON row
+  is in main menu > CONTENT from 0.1.2 (applied when you leave CONTENT), and in Options >
+  Difficulty in 0.1.1. "1998 (ORIGINAL)" is always there.
 - **Audio packs** and **complete community installs** work too. An install is split into
   its circuits, its season and its sounds.
 - **Mod bikes** can be ridden in single race and time trial, on the OPEN BIKES pages
