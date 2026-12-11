@@ -13,7 +13,9 @@ Everything else is new, and you can use it or not.
 - **Options > Difficulty**: opposition strength up to 180 % and show or hide the ghost (in
   0.1.1 also the season rows).
 - **Options > Controls**: force feedback strength, invert steering (for handlebar
-  setups) and the adaptive triggers of a DualSense. Any gamepad works in the menus.
+  setups) and the adaptive triggers of a DualSense. Any gamepad works in the menus. From
+  0.1.2, the CAMERA panel sets the field of view, distance, height and tilt of each view
+  (also in the pause menu); ORIGINAL keeps the original views.
 
 ## Custom championship
 
@@ -30,8 +32,8 @@ list of each stock circuit and the table of the weekly challenge. The challenge 
 
 - Only laps with the stock 1998 season and bikes, without assists and with the normal
   game rules, count for the world records.
-- The weekly challenge sets the circuit, the bike and the weather. The WEEKLY CHALLENGE
-  button gets it. One row per player, your best lap.
+- The weekly challenge sets the circuit, the bike and the weather. The CHALLENGE button
+  (WEEKLY CHALLENGE in 0.1.1) gets it. One row per player, your best lap.
 - GET GHOST loads someone's lap as your ghost.
 
 The first time you reach the main menu the game asks once whether to share your laps
@@ -95,7 +97,8 @@ sharing them.
 With the stock content, LAN works like the original. With mods, the host can also tick
 mod circuits (up to 50), pick a custom calendar, and anyone can change bike in the room.
 If a player doesn't have something, the game asks them once and downloads it from the
-room. Everybody needs the same season.
+room. In 0.1.1 everybody needs the same season. From 0.1.2 a player with another season can
+join: they see the host's bikes they can load, with riders and helmets from their own season.
 
 Every PC needs the same OpenGP500 version and its own copy of the game (installed, or put there
 with "Install from the CD / image...", see [INSTALL.md](INSTALL.md)). Allow

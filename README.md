@@ -7,7 +7,7 @@ things: online lap records, a weekly hotlap challenge, mods and LAN races with m
 It's free and it's a fan project. It doesn't include any file from the original game,
 so you need your own copy.
 
-This is version 0.1.1. Expect some rough edges.
+This is version 0.1.2. Expect some rough edges.
 
 ## What you need
 

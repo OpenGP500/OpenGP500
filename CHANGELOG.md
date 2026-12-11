@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.1.2 - CONTENT screen, camera settings and mod fixes
+
+Release date: 2026-12-11.
+
+- SEASON, ROSTER and SEASON LOOK moved from Options > Difficulty to main menu > CONTENT.
+  A season mod you add is used only after you choose it in SEASON.
+- ADD MOD button in CONTENT: pick the mod files or a folder and the game copies and imports them.
+- New CAMERA panel (Options > Controls, also in the pause menu): field of view for each view,
+  distance, height and look-at height for the chase views, tilt and eye position for the onboard
+  views. ORIGINAL, the default, keeps the original views.
+- Classic LAN: a player with another season can join the room (both on 0.1.2) and race the
+  host's field; riders and helmets stay those of their own season.
+  Rooms allow AI when every circuit has AI data, even unverified.
+- Time trial: BEST LAP / SAME BIKE switch under GHOST, to race against your best lap with the
+  same bike.
+- The replay keeps the whole race from the start.
+- Fixed the starting grid shifted with a season mod when the copy has loose track files.
+- More community circuits load: decimal commas in trackdata.txt, more than 64 TV cameras,
+  bright sun colours and some RAR archives no longer stop them. The AI rides circuits with
+  rough AI data far better.
+- Textures of the series circuits and of mod circuits can be replaced with your own files.
+- Practice and qualifying HUD, time trial HUD and grandstands like the original.
+- WORLD RECORDS: the scrollbar works with the mouse. A lap that doesn't count because of the
+  gp500.ini rules now says which rule.
+- The weekly challenge stays armed between sessions.
+- Fixed stutter in time trial that grew with the number of mods, and the mouse arrow staying
+  on screen during the race.
+- Missing characters in the Classic menus no longer show as '#'.
+
+The release notes are in `CHANGELOG.txt`, inside the zip.
+
 ## 0.1.1 - fixes and install from the CD
 
 Release date: 2026-12-08.
