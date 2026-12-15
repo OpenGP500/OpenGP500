@@ -62,6 +62,37 @@ To switch the online part off, write `url=off` in
 `%USERPROFILE%\AppData\LocalLow\OpenGP500\OpenGP500\Online\online.txt`.
 To use another alias instead of your rider name, write `alias=...` in that same file.
 
+During some network blocks the game shows the public copy of the tables, up to a day old; your laps are sent when the server is reachable again.
+
+## Discord games
+
+If your community runs Discord games, a game created in the channel gets a card with a Join button. Press it and open the link
+you are given: the browser starts OpenGP500 and takes you to the game. If the browser does not open the game, run OpenGP500, go to
+Multiplayer > JOIN, type the code of the message in the address box (for example `ABCD-EFGH-2345`) and press CONTINUE. The host
+must have the UDP port 27500 open (forwarded in the router) so the others can reach the game.
+
+The first time you open one of these links the game asks once to allow `opengp500://` links (a key written under your own Windows
+user, no administrator needed) and, before opening or joining a game, asks for your consent: opening a game sends your IP address to
+the server, which keeps it only while the game is open and gives it to the players who join; joining makes the server see your IP
+(only a hash of the truncated address is kept, for 30 days, for the limits). No file of your game is sent. You can switch the links
+off or on again with the "Discord links" button of WORLD RECORDS (it removes the key). To remove the key by hand delete
+`HKEY_CURRENT_USER\Software\Classes\opengp500`. Discord games need the online server; with
+`url=off` (see above) they do not exist.
+
+## Updates
+
+From 0.1.3 the game checks for a newer version when it reaches the main menu and, if there is one, asks: UPDATE, LATER or
+DON'T REMIND ME ABOUT THIS ONE (LATER asks again at the next start). UPDATE downloads the zip from this repository's release page,
+checks it against a signed list of files, closes the game, replaces only the game's own files and starts it again. Your `Imported`,
+`Mods`, `Seasons`, `CD` folders, `gp500_paths.txt` and your saved data are never touched. If the update fails or Windows is shut
+down half way, the previous files are put back (at the next start, or by running `Update\gp500-swap.exe`). The PREVIOUS VERSION button in About (shown after an update)
+goes back to the version before the last update. If the folder cannot be written to (for example Program Files) or this copy is
+too old for a direct update, the game only shows the link to the downloads page. Version 0.1.2 and earlier have no updater: download
+the zip by hand once.
+
+The check is one anonymous request to the project's server (or to its public release page if the server is down); nothing about you is
+sent. To switch it off write `update=off` in `Online\online.txt` (`url=off` switches off the online part as well).
+
 ## Mods
 
 Drop the mod in the `Mods` folder as you downloaded it (zip, rar, 7z, ace or a folder)
@@ -89,6 +120,23 @@ game uses one season and tells you.
 - **Mod bikes** can be ridden in single race and time trial, on the OPEN BIKES pages
   after the normal teams. Not in the championship, and no records with them.
 
+### Editing a season's textures (Classic)
+
+The rider, helmet and bike textures of a season you installed live in
+`Seasons\<author.name>\Data\Textures\...`, with the same names the mod uses
+(`Riders\<folder>\Rider.bmp`, `Riders\<folder>\Helmet.bmp`, `Bikes\...`). Edit or replace a file there.
+
+- .bmp, .tga and (from 0.1.3) .png are accepted. If a texture exists in more than one
+  format in the same folder, .bmp wins, then .tga (for the `AL_` ones, .tga first). A .png is used only
+  when no .bmp or .tga of that name exists in any folder the game looks in (`Generic` included). The log
+  (`Player.log`) tells you which file is used and which is ignored.
+- Restart the game to see the change.
+- Re-import does not touch your edits while the mod itself does not change. If you update the mod, or a new OpenGP500 version reinstalls it,
+  the layer is installed again and your edits are replaced: keep a copy, or edit the mod in `Mods` and re-import.
+- The `bike.png` in `Imported\bikes` is for HD / as a template. Classic does not read it.
+- A large texture is loaded whole (a .png larger than 4096 pixels on a side is not loaded), but at game
+  distance the rider covers few pixels (you notice it in replays and close cameras), so a huge file brings little.
+
 Mods are made by other people and don't come with OpenGP500. Check their licence before
 sharing them.
 
@@ -103,6 +151,14 @@ join: they see the host's bikes they can load, with riders and helmets from thei
 Every PC needs the same OpenGP500 version and its own copy of the game (installed, or put there
 with "Install from the CD / image...", see [INSTALL.md](INSTALL.md)). Allow
 `OpenGP500.exe` in the Windows firewall (private networks).
+
+### Playing over the Internet
+
+You do not need a VPN tool. The host opens (forwards) **UDP port 27500** in the router to the
+local IP of their PC, and allows `OpenGP500.exe` in the Windows firewall (private networks and, if it
+still does not work, public ones). Guests type the host's public IP (or `ip:27500`, or a host name) in the
+address field of the multiplayer screen. Guests do not need to open anything. Mod content the room shares
+is sent over the same UDP port, so nothing else has to be opened.
 
 Nothing from the original game goes over the network: each PC uses its own copy.
 

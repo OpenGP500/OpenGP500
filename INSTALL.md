@@ -64,7 +64,8 @@ OpenGP500 can install the game by itself from the CD or from an image of it.
 
 If some of the intro films can't be read (a scratched disc), the game says so and works
 without them. OpenGP500 never runs anything from the disc, never writes to it and doesn't touch
-the Windows registry. To remove the installed game, delete that `Game` folder.
+the Windows registry (the only exception is the optional Discord links: if you allow them the game writes
+`HKEY_CURRENT_USER\Software\Classes\opengp500`, see GUIDE.md; delete that key to remove them). To remove the installed game, delete that `Game` folder.
 
 ## Only have an image and an installed copy that lacks files?
 

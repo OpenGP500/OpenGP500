@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.1.3 - Discord races, records fallback and mod fixes
+
+Release date: 2026-12-15.
+
+- In-game updater: from this version on, the game offers new versions itself and checks the
+  download against a signed list before touching anything. Your Imported, Mods, Seasons and
+  saved data are never replaced, and PREVIOUS VERSION in About goes back. 0.1.2 users update
+  by hand one last time.
+- Network races created from the community Discord with `/partida`: the bot posts a card with
+  a Join button that opens the game and joins the host, with no IP to type.
+- WORLD RECORDS: when the server can't be reached, the public copy of the tables (up to a day
+  old) is shown and your laps are sent later. The title shows the circuit name, and each past challenge
+  in HISTORY opens with its final table and your position.
+- Fixed parts of the bikes looking see-through with some season mods.
+- Fixed flickering trees on community circuits (the first start converts your mod circuits
+  again, which takes a while).
+- CONTENT is always reachable with mod menu skins.
+- Time trial: G hides or shows the ghost (and silences it).
+- Season textures can be .png files.
+- Replays are saved on their own when a session ends, as in the original, and now also on mod
+  circuits and with mod bikes. Optional TV caption in replays.
+- Gamepad right stick turns your head in the onboard views; optional HUD gear in the cockpit.
+
+The release notes are in `CHANGELOG.txt`, inside the zip.
+
 ## 0.1.2 - CONTENT screen, camera settings and mod fixes
 
 Release date: 2026-12-11.
