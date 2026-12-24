@@ -1,5 +1,54 @@
 # Changelog
 
+## 0.1.4 - Split screen, menu music and pilots
+
+Release date: 2026-12-24.
+
+**New**
+
+- **Split screen for 2 to 4 players on one PC**: single races, practice, qualifying, time trial,
+  championships and LAN games, with season mods and mod circuits too. Each player has their own
+  pilot, team, bike, camera, pits, results, records and ghost.
+- **Controls for each player**: four sets, for the keyboard or a specific gamepad (Pad 1 to 4).
+  Up to four players can share one keyboard.
+- **Riding aids for each player**: gears, braking and rider leaning, each manual or automatic.
+- **Menu music from your own game CD**, or from a `Music` folder with your own files.
+- **Pilots**: several people can share the PC, each with their own settings, controls, records,
+  saved games and online identity. Your current data stays as the first pilot.
+- **Portable mode**: keep all the data next to the game.
+- **STOCK COLLISION**: bikes touch again with season mods that ship a broken collision shape.
+- The numeric keypad digits and the extra `<` `>` key can be bound in Controls, and the M key is
+  free (it used to mute the sound).
+- TV caption in replays: OFF, ALWAYS or 5 S, and T shows or hides it.
+
+**Mods**
+
+- Season mods made for a modified game exe show their own menus, with their films and sound.
+- Fixed mod riders whose head sank between the shoulders.
+- Four-stroke sound for the bikes that a season's sound pack does not cover.
+- The race board shows the default record of mod circuits, and you can edit it.
+- The files you edit in an installed season are kept, and editing its `GPParticipants.txt` now
+  changes the riders. CONTENT has buttons that open the season and circuit folders.
+- Fixed blue edges on fences and nets of community circuits (the first start converts your mod
+  circuits again, which takes a while).
+- WORLD RECORDS is reachable with mod menu skins too.
+
+**Fixes**
+
+- Replays recorded on mod circuits, or with a season that has no rider number 1, load again.
+- Replay bar: no longer in screenshots, and no more 4:3 view with black bars on wide screens.
+- The penalty message in replays shows the rider's name and the seconds.
+- Possible fix for races with no engine sound.
+- Long names are no longer cut in the lists added by OpenGP500: the selected row shows them whole.
+- Installing from a CD image that contains links is refused with a clear message.
+
+**Online and LAN**
+
+- 0.1.4 can only join 0.1.4 rooms, in LAN and in Discord races.
+- Discord races show the host's season and circuit, and tell you when the host runs another version.
+
+The full release notes are in `CHANGELOG.txt`, inside the zip.
+
 ## 0.1.3 - Discord races, records fallback and mod fixes
 
 Release date: 2026-12-15.

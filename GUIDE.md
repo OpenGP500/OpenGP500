@@ -110,6 +110,7 @@ game uses one season and tells you.
   against the AI. If not, time trial and practice. Their records are kept apart.
   From 0.1.2, their textures are also written as PNG files in `Imported\tracks\<circuit>\model\textures`:
   put a .bmp, .tga or edited .png with the same name there to replace one (Classic). Re-import never overwrites it.
+  Their lap and top-speed records can be edited too (see below).
 - **Seasons** (riders, teams, bikes, menus, sounds) have one more step: choose the season in
   the SEASON row, or the game keeps using the one selected before. A season you added shows
   up in the CONTENT list straight away, but it isn't used until you choose it. The SEASON row
@@ -119,6 +120,29 @@ game uses one season and tells you.
   its circuits, its season and its sounds.
 - **Mod bikes** can be ridden in single race and time trial, on the OPEN BIKES pages
   after the normal teams. Not in the championship, and no records with them.
+
+### Editing a mod circuit's records (Classic)
+
+Every imported mod circuit has a text file `Default_Best_Laps.txt` in its folder,
+`Imported\tracks\<circuit>\`. It is the circuit's own file if the mod brought one; if not,
+the game leaves a commented template with no records in it. Open it with any text editor:
+each block (`[BestLap Official]`, `[BestLap Unofficial]`, `[BestLap RealLife]`, `[TopSpeed Official]`...)
+has a `Rider Name` and a `Lap Time` (seconds) or `Speed` (km/h), each value after two TABs. A block with a lap
+of 36000 or a speed of 0 means "no record". Lines starting with `#` are ignored.
+
+- The game reads the file every time the circuit loads, so just restart the race. If it has at least
+  one valid lap, it is used instead of what the import stored in `records-default.json`.
+- The record board in the race, the circuit card and the loading screen all show the **better** of this
+  file's record and your own best lap on that circuit. The `[TopSpeed ...]` blocks give the board's top speed.
+- Editing it does not freeze the circuit folder, it is not part of what makes two copies of a circuit
+  "the same" in a LAN game, and Re-import never overwrites it while the mod's own records do not change.
+- If the mod is updated with different records, the mod's new file comes in and your edited one is copied to
+  `Imported\tracks\<circuit>\.replaced\<date>\Default_Best_Laps.txt` (CONTENT shows a note). Copy your lines back from
+  there if you want them. If that copy cannot be made, your file is kept as it is and the note says so.
+  Delete the file to get the mod's again.
+- Circuits imported before 0.1.4 get the file on the next Re-import without being converted again (not
+  folders you changed by hand and the game kept as they are). Those made from the old `records-default.json` have
+  no top-speed blocks; they come back when the circuit is converted again.
 
 ### Editing a season's textures (Classic)
 
@@ -131,14 +155,77 @@ The rider, helmet and bike textures of a season you installed live in
   when no .bmp or .tga of that name exists in any folder the game looks in (`Generic` included). The log
   (`Player.log`) tells you which file is used and which is ignored.
 - Restart the game to see the change.
-- Re-import does not touch your edits while the mod itself does not change. If you update the mod, or a new OpenGP500 version reinstalls it,
-  the layer is installed again and your edits are replaced: keep a copy, or edit the mod in `Mods` and re-import.
+- Re-import does not touch your edits while the mod itself does not change. If you update the mod (a different file in `Mods`), or a new
+  OpenGP500 version reinstalls it, the new version is installed and the files you edited or added under `Data\` are copied to
+  `Seasons\<author.name>\.replaced\<date>\Data\...` (same relative path; earlier `.replaced` folders are carried over). The Content log
+  says how many. If those copies cannot be made (a locked file, a path too long), the season is **not** updated this time: the installed
+  folder stays exactly as it was, the log says so, and Re-import tries again. Your `season-roster.txt`, `calendar.txt` and `gp500.ini`
+  are kept in place as before. To keep an edit, copy it back from `.replaced`.
+- In CONTENT, **Season folder** opens the folder of the season selected there, and **Tracks folder** opens `Imported\tracks`.
 - The `bike.png` in `Imported\bikes` is for HD / as a template. Classic does not read it.
 - A large texture is loaded whole (a .png larger than 4096 pixels on a side is not loaded), but at game
   distance the rider covers few pixels (you notice it in replays and close cameras), so a huge file brings little.
 
 Mods are made by other people and don't come with OpenGP500. Check their licence before
 sharing them.
+
+## Split screen
+
+From 0.1.4, 2 to 4 players can ride on the same PC. Press SPLIT SCREEN on the main menu, under MULTIPLAYER (if the menu of a season
+mod has no room for it, it is in Options > Graphics). Each player joins with their own device and leaves with the button on
+their row. The first one is always the active pilot (change it with PILOT on the main menu); the others can choose theirs
+here:
+
+- Join with Enter or Space (keyboard) or Start / A (gamepad). From the third player on, the keyboard joins with Space, or click
+  the free row.
+- Choose stacked or side-by-side views, accept, and start a session as usual.
+
+**Devices.** Click a player's device (or press Enter / A on it) to go through the free ones: keyboard, Pad 1 to Pad 4.
+A gamepad that is already playing only changes its own row. After giving up its seat, a gamepad joins again with
+Start. To find out which gamepad is which, press a trigger: its player's row lights up. With split screen set up, every player can also change
+device in Options > Controls, from the main or the pause menu, with the button at the top right: keyboard or Pad 1 to
+Pad 4. If another player holds that gamepad, the two swap, and the screen says so before you accept.
+
+**Bikes.** Each player picks a team and a bike in turn. A bike that is already taken is greyed out and marked with its
+player, and CANCEL returns to the previous player. In LAN games the extra players of a PC can only pick series bikes, and
+get the next free one if theirs is taken.
+
+**Controls for each player.** Options > Controls has buttons for PLAYER 1 to 4, also from the pause menu. Each player always
+uses the set with their number, whichever key or button they joined with. Everything on the screen belongs to the selected
+set, except the CAMERA panel, which is shared. A player who joined with a gamepad uses the gamepad profile of their set.
+
+**Riding aids for each player.** Options > Difficulty, from the main menu, has the same buttons for PLAYER 1 to 4. The three
+rows marked P1 to P4 (gears, braking and rider leaning) belong to the selected player; players 2 to 4 follow player 1 until
+they choose something. The other rows are shared by everyone. As with one player, set them before the race.
+
+Players 2, 3 and 4 start with these keys, and you can change them:
+
+| Action | Player 2 | Player 3 | Player 4 (numeric keypad) |
+|---|---|---|---|
+| Throttle / brake | W / S | U / J | 8 / 5 |
+| Steer left / right | A / D | H / K | 4 / 6 |
+| Gear up / down | E / C | I / comma | 9 / 7 |
+| Lean left / right | X / V | O / P | 1 / 3 |
+| Lean forward / back | T / Y | 8 / 9 | minus / plus |
+| Look back, reverse | B, N | full stop, 0 | 0, decimal point |
+| Change camera | F | 7 | * |
+
+Player 4's keys need Num Lock on. When players share the keyboard and use the same key, the one with the higher number keeps
+it and the other's is moved to a free key for that race; with several players set up, their sets show which keys move.
+
+Good to know:
+
+- Many keyboards miss keys when several are held down at once, so with 3 or 4 players gamepads work better. If a gamepad goes off in a race on one PC, the game pauses
+  until you resume it; plug it back in and it returns to the same player.
+- A saved single race is resumed with one player.
+- Any player can pause. Options > Controls then opens on the set of the player who paused.
+- In a time trial each player can end their own session while the others keep riding. In a race, ending the session ends it
+  for everybody, and whoever has not finished is not classified.
+- In a single session, if the circuit cannot hold everybody, only the players that fit ride and the game says so.
+- The number of players of a championship is set when you create it. If a circuit's grid cannot hold everybody, or the riders
+  of a round do not match the championship's, player 1 rides that round alone.
+- The weekly challenge is for one player, and nothing from a split-screen session is sent online.
+- Each view is drawn separately, so on a slow PC lower the graphics level with 3 or 4 players.
 
 ## LAN
 
